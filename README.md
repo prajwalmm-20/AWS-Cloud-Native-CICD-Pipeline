@@ -36,37 +36,37 @@ Source Bucket → CodePipeline → CodeBuild → Deployment Bucket → Static We
 
 ### Buckets
 
-![Buckets](<Screenshots/01-Buckets.png>)
+![Buckets](Screenshots/01-Buckets.png)
 
 ### Source Bucket
 
-![Source-Bucket](<Screenshots/02-Source-Bucket.png>)
+![Source-Bucket](Screenshots/02-Source-Bucket.png)
 
 ### Deployment Bucket
 
-![Deployment-Bucket](<Screenshots/03-Deployment-Bucket.png>)
+![Deployment-Bucket](Screenshots/03-Deployment-Bucket.png)
 
 ### Codebuild Project
 
-![Codebuild-Project](<Screenshots/04-Codebuild-Project.png>)
+![Codebuild-Project](Screenshots/04-Codebuild-Project.png)
 
 ### Successful Build
 
-![Successful-Build](<Screenshots/05-Successful-Build.png>)
+![Successful-Build](Screenshots/05-Successful-Build.png)
 
 ### Successful Pipeline
 
-![Successful-Pipeline](<Screenshots/06-Successful-Pipeline.png>)
+![Successful-Pipeline](Screenshots/06-Successful-Pipeline.png)
 
 ## Website Output
 
 ### Version 1 - Initial Deployment
 
-![Version-1](<Screenshots/07-Version-1.png>)
+![Version-1](Screenshots/07-Version-1.png)
 
 ### Version 2 - Automatic Deployment
 
-![Version-2](<Screenshots/08-Version-2.png>)
+![Version-2](Screenshots/08-Version-2.png)
 
 
 
